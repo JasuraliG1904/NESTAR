@@ -5,7 +5,7 @@ import type { ObjectId } from 'mongoose';
 @ObjectType()
 export class Member {
 	@Field(() => String)
-    _id: ObjectId;
+	_id: ObjectId;
 
 	@Field(() => MemberType)
 	memberType: MemberType;
@@ -77,4 +77,7 @@ export class Member {
 
 	@Field(() => Date)
 	updatedAt: Date;
+
+	@Field(() => String, { nullable: true })
+	accessToken?: string;
 }
